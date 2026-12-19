@@ -3,6 +3,8 @@ name = "port-sim"
 version = "0.1.0"
 description = "Argon trains a small open model on PortSimEnv: an SFT loop where Gemini 4 Argon reads every rollout and rewrites the recipe"
 readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "pyarrow>=17",
